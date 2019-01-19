@@ -1,5 +1,7 @@
 Welcome to the esp8266-NFC-doorlock- wiki!
 
+![ESP8266, relay and power supply installed in an electrical box](https://drive.google.com/file/d/0B0v8ppE_BifQZ0NRODlKRDZBODFLZWItcVpwYWJnT0t2OVZ3/view?usp=sharing)
+
 
 esp8266-NFC-doorlock-
 Creative Commons License NFC Door lock by Michael Dale Burton is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.
