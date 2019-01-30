@@ -7,17 +7,16 @@ esp8266-NFC-doorlock-
 Creative Commons License NFC Door lock by Michael Dale Burton is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.
 
 Implements a door lock system using NFC reader and the Blynk app
-Blynk is used to store the data on the cloud and provide
-a smart phone interface for adding, removing and assigning cards
+Blynk is used to provide a smart phone interface for adding, removing and assigning cards
 Device selector is used to choose the lock/door
-in this version the card / nfc data is stored in the SPIFFS memory
+in this version the data is stored in the SPIFFS memory
 
 20 cards are supported per lock
-2 slaved locks are supported
+Unlimited slaved locks are supported
 1 master  is used as the scanner for adding cards it can also be used as a lock
 you will need blynk tokens.
-One for each lock. .
-You must have at least one. It will act as the master and the lock.
+One for each lock.
+If you have only one it can act as the master and the lock.
 
 Nodemcu esp8266 and PN532 hardware is used
 
